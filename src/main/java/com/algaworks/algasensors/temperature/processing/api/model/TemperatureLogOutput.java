@@ -9,7 +9,7 @@ import java.util.UUID;
 
 @Data
 @Builder
-public class TemperatureLogOutPut {
+public class TemperatureLogOutput {
 
     private UUID id;
     private TSID sensorId;

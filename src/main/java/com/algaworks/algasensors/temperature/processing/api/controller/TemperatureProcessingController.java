@@ -1,6 +1,6 @@
 package com.algaworks.algasensors.temperature.processing.api.controller;
 
-import com.algaworks.algasensors.temperature.processing.api.model.TemperatureLogOutPut;
+import com.algaworks.algasensors.temperature.processing.api.model.TemperatureLogOutput;
 import com.algaworks.algasensors.temperature.processing.common.IdGenerator;
 import io.hypersistence.tsid.TSID;
 import lombok.extern.slf4j.Slf4j;
@@ -33,7 +33,7 @@ public class TemperatureProcessingController {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST);
         }
 
-        TemperatureLogOutPut logOutPut = TemperatureLogOutPut.builder()
+        TemperatureLogOutput logOutPut = TemperatureLogOutput.builder()
                 .id(IdGenerator.generateTimeBasedUUID())
                 .sensorId(tsidSensorId)
                 .value(temperature)
